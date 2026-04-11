@@ -1,0 +1,50 @@
+{
+  "name": "@omnifolio/tiered-cache",
+  "version": "1.0.0",
+  "description": "Two-tier caching (L1 in-memory + L2 Redis) with stale-while-revalidate, circuit breaker state, request deduplication, and LRU eviction. Built for multi-instance deployments.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "cache",
+    "redis",
+    "upstash",
+    "tiered-cache",
+    "l1-l2",
+    "stale-while-revalidate",
+    "swr",
+    "circuit-breaker",
+    "lru",
+    "cloud-run",
+    "typescript"
+  ],
+  "author": "OmniFolio <engineering@omnifolio.app>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/omnifolioapp/tiered-cache.git"
+  },
+  "homepage": "https://omnifolio.app",
+  "funding": "https://omnifolio.app",
+  "bugs": {
+    "url": "https://github.com/omnifolioapp/tiered-cache/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.4.0",
+    "vitest": "^1.6.0"
+  }
+}
